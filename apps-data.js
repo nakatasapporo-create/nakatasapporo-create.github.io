@@ -508,6 +508,19 @@ const APP_DATA = [
     "releaseDate": "2026-09"
   },
   {
+    "id": "warizan",
+    "title": "わり算のもんだい",
+    "description": "小３の割り算の問題集です。あまりがある割り算とあまりがない割り算を選べます。",
+    "category": "study",
+    "tags": [
+      "study"
+    ],
+    "icon": "fa-solid fa-chart-kanban",
+    "path": "https://nakatasapporo-create.github.io/warizan/",
+    "gradient": "from-blue-600 to-cyan-500",
+    "releaseDate": "2026-12"
+  },
+  {
     "id": "schoolcalendar",
     "title": "見通しカレンダー",
     "description": "一週間の学校生活の見通しをもてるように作成したカレンダーです。好きなイラストを追加できます。先生モードのパスワードは「1234」です。",
